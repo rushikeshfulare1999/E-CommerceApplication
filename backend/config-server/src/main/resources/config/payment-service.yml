@@ -5,7 +5,7 @@ spring:
   datasource:
     url: ${PAYMENT_DB_URL:jdbc:mysql://localhost:3306/ecommerce_payment_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC}
     username: ${PAYMENT_DB_USERNAME:root}
-    password: ${PAYMENT_DB_PASSWORD:rishabh2506}
+    password: ${PAYMENT_DB_PASSWORD:Rushi@1999}
   jpa:
     hibernate:
       ddl-auto: update
